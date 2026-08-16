@@ -1,4 +1,4 @@
-# GNR602: EuroSAT SVM Land Cover Classifier
+# GNR602: Multi-Class Satellite Imagery Classification Using Support Vector Machine (SVM) Architecture
 
 A Tkinter-based desktop application for classifying EuroSAT satellite imagery
 using Support Vector Machines (SVM). Compares **One-vs-One (OvO)** and
